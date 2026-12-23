@@ -1,28 +1,22 @@
 {
-  "updated_at": "2026-12-23T00:12:07+09:00",
+  "updated_at": "2026-12-24T00:01:32+09:00",
   "stocks": [
     {
       "code": "7974.T",
       "name": "任天堂",
-      "close": 9260.0,
-      "ma25": 8797.4,
-      "ma75": 8482.1,
-      "distance_ma25": 5.3,
-      "distance_ma75": 9.2,
-      "vol_ratio": 1.11,
-      "near_60d_high": 0.995,
-      "score": 4,
+      "close": 9181.0,
+      "ma25": 8808.9,
+      "ma75": 8485.0,
+      "distance_ma25": 4.2,
+      "distance_ma75": 8.2,
+      "vol_ratio": 0.81,
+      "near_60d_high": 0.987,
+      "score": 3,
       "above_ma25": true,
       "ma25_above_ma75": true,
-      "volume_ok": true,
+      "volume_ok": false,
       "near_high_ok": true,
       "history": [
-        {
-          "date": "2026-08-07",
-          "close": 7966.6,
-          "ma25": 7259.0,
-          "ma75": 7264.3
-        },
         {
           "date": "2026-08-10",
           "close": 8186.5,
@@ -556,31 +550,31 @@
           "close": 9260.0,
           "ma25": 8797.4,
           "ma75": 8482.1
+        },
+        {
+          "date": "2026-12-22",
+          "close": 9181.0,
+          "ma25": 8808.9,
+          "ma75": 8485.0
         }
       ]
     },
     {
       "code": "4413.T",
       "name": "ボードルア",
-      "close": 2943.0,
-      "ma25": 2941.4,
-      "ma75": 2952.5,
-      "distance_ma25": 0.1,
-      "distance_ma75": -0.3,
-      "vol_ratio": 0.28,
-      "near_60d_high": 0.971,
+      "close": 2947.0,
+      "ma25": 2941.7,
+      "ma75": 2952.3,
+      "distance_ma25": 0.2,
+      "distance_ma75": -0.2,
+      "vol_ratio": 0.25,
+      "near_60d_high": 0.973,
       "score": 2,
       "above_ma25": true,
       "ma25_above_ma75": false,
       "volume_ok": false,
       "near_high_ok": true,
       "history": [
-        {
-          "date": "2026-08-07",
-          "close": 2698.0,
-          "ma25": 2970.8,
-          "ma75": 2542.3
-        },
         {
           "date": "2026-08-10",
           "close": 2788.0,
@@ -1114,31 +1108,31 @@
           "close": 2943.0,
           "ma25": 2941.4,
           "ma75": 2952.5
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2947.0,
+          "ma25": 2941.7,
+          "ma75": 2952.3
         }
       ]
     },
     {
       "code": "6526.T",
       "name": "ソシオネクスト",
-      "close": 1911.0,
-      "ma25": 1714.3,
-      "ma75": 1857.5,
-      "distance_ma25": 11.5,
-      "distance_ma75": 2.9,
-      "vol_ratio": 0.94,
-      "near_60d_high": 0.841,
-      "score": 1,
+      "close": 1940.0,
+      "ma25": 1720.2,
+      "ma75": 1857.0,
+      "distance_ma25": 12.8,
+      "distance_ma75": 4.5,
+      "vol_ratio": 1.36,
+      "near_60d_high": 0.858,
+      "score": 2,
       "above_ma25": true,
       "ma25_above_ma75": false,
-      "volume_ok": false,
+      "volume_ok": true,
       "near_high_ok": false,
       "history": [
-        {
-          "date": "2026-08-07",
-          "close": 1957.7,
-          "ma25": 2343.5,
-          "ma75": 2387.2
-        },
         {
           "date": "2026-08-10",
           "close": 1944.9,
@@ -1672,31 +1666,31 @@
           "close": 1911.0,
           "ma25": 1714.3,
           "ma75": 1857.5
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1940.0,
+          "ma25": 1720.2,
+          "ma75": 1857.0
         }
       ]
     },
     {
       "code": "5253.T",
       "name": "カバー",
-      "close": 1255.0,
-      "ma25": 1228.8,
-      "ma75": 1457.1,
-      "distance_ma25": 2.1,
-      "distance_ma75": -13.9,
-      "vol_ratio": 0.73,
-      "near_60d_high": 0.754,
+      "close": 1246.0,
+      "ma25": 1226.7,
+      "ma75": 1451.3,
+      "distance_ma25": 1.6,
+      "distance_ma75": -14.1,
+      "vol_ratio": 0.75,
+      "near_60d_high": 0.749,
       "score": 1,
       "above_ma25": true,
       "ma25_above_ma75": false,
       "volume_ok": false,
       "near_high_ok": false,
       "history": [
-        {
-          "date": "2026-08-07",
-          "close": 1632.0,
-          "ma25": 1587.5,
-          "ma75": 1510.0
-        },
         {
           "date": "2026-08-10",
           "close": 1610.0,
@@ -2230,31 +2224,31 @@
           "close": 1255.0,
           "ma25": 1228.8,
           "ma75": 1457.1
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1246.0,
+          "ma25": 1226.7,
+          "ma75": 1451.3
         }
       ]
     },
     {
       "code": "6227.T",
       "name": "AIメカテック",
-      "close": 4320.0,
-      "ma25": 4131.4,
-      "ma75": 5587.9,
-      "distance_ma25": 4.6,
-      "distance_ma75": -22.7,
-      "vol_ratio": 0.51,
-      "near_60d_high": 0.468,
-      "score": 1,
-      "above_ma25": true,
+      "close": 4085.0,
+      "ma25": 4108.4,
+      "ma75": 5558.1,
+      "distance_ma25": -0.6,
+      "distance_ma75": -26.5,
+      "vol_ratio": 0.71,
+      "near_60d_high": 0.443,
+      "score": 0,
+      "above_ma25": false,
       "ma25_above_ma75": false,
       "volume_ok": false,
       "near_high_ok": false,
       "history": [
-        {
-          "date": "2026-08-07",
-          "close": 6960.0,
-          "ma25": 6728.8,
-          "ma75": 6767.4
-        },
         {
           "date": "2026-08-10",
           "close": 6590.0,
@@ -2788,6 +2782,12 @@
           "close": 4320.0,
           "ma25": 4131.4,
           "ma75": 5587.9
+        },
+        {
+          "date": "2026-12-22",
+          "close": 4085.0,
+          "ma25": 4108.4,
+          "ma75": 5558.1
         }
       ]
     }
